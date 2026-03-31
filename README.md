@@ -22,3 +22,6 @@ Started officially in 2026, an adaption of studies from a few months back with t
 - Compile Data of Project Progression and Development (How and the why decision making)
 - Integrate MCP for more generalist approach (in addtion to the above)
 - Clean Graphics and Interface for Firm Branding
+
+## Contributors
+- Claude (claude-sonnet-4-6) — AI assistant contributing to development, analysis, and tooling within this project.
