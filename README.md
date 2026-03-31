@@ -24,4 +24,5 @@ Started officially in 2026, an adaption of studies from a few months back with t
 - Clean Graphics and Interface for Firm Branding
 
 ## Contributors
-- Claude (claude-sonnet-4-6) — AI assistant contributing to development, analysis, and tooling within this project.
+- Me
+- Claude
